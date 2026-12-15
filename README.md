@@ -17,7 +17,7 @@ Start with Nosana. Between 1 and 8 December 2026, NOS lost 8.80% from the first 
 
 [CoinGecko](https://www.coingecko.com/en/api) supplies token identification, historical prices, market caps, volume, benchmarks, NFT data, DEX pool data and wallet token pricing. CHAINFRAME resolves names and contracts, requests range charts, aligns comparison series, measures peak-to-trough drawdown and ranks moves against earlier observations. Radar uses the same source for watchlist scans. Evidence includes request URLs, retrieval times and digests where available. The older FTX case uses separately identified Coinbase candles.
 
-The public deployment uses bounded public CoinGecko requests. Provider coverage, rate limits and plan requirements apply. Fresh historical NFT floors, some pool data and priced liquidity events require eligible access. Missing data is marked as unavailable. A recorded replay never silently substitutes for a new provider request.
+The hosted service uses a server-side CoinGecko credential with a global limit of 48 requests per UTC day, at most 16 per visitor. Anonymous market access is disabled. Provider coverage, rate limits and plan requirements apply. Fresh historical NFT floors, some pool data and priced liquidity events require eligible access. Missing data is marked as unavailable. A recorded replay never silently substitutes for a new provider request.
 
 ## How Solana is used
 
@@ -47,7 +47,7 @@ The verifier checks saved payloads and hashes. To regenerate the optional local 
 
 ## Cloudflare
 
-Build with `node scripts/build-cloudflare.mjs` before running Wrangler 4. The build copies only the web assets, selected public examples and verified captures into `.runtime/public`. The Worker serves these assets and runs the same investigation engine as the local studio. A SQLite Durable Object coordinates global and per-visitor usage limits, caches and report expiry. Configure a dedicated Helius key with `wrangler secret put HELIUS_API_KEY` on your own Worker. Review [the deployment settings](wrangler.jsonc) and [hard ceilings](cloudflare/storage.mjs) before using `wrangler deploy`.
+Build with `node scripts/build-cloudflare.mjs` before running Wrangler 4. The build copies only the web assets, selected public examples and verified captures into `.runtime/public`. The Worker serves these assets and runs the same investigation engine as the local studio. A SQLite Durable Object coordinates global and per-visitor usage limits, caches and report expiry. Configure a dedicated CoinGecko key with `wrangler secret put COINGECKO_PRO_API_KEY` and a dedicated Helius key with `wrangler secret put HELIUS_API_KEY` on your own Worker. Review [the deployment settings](wrangler.jsonc) and [hard ceilings](cloudflare/storage.mjs) before using `wrangler deploy`.
 
 ## Long Tail hackathon build
 

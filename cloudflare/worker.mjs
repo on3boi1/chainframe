@@ -3,7 +3,7 @@ import {createHash} from 'node:crypto';
 import {engine,prepareRecord} from '../server/investigate.mjs';
 import {summary} from '../server/analytics.mjs';
 import {historicalSignals,scan} from '../server/radar.mjs';
-import {hasHelius,limits,liveData} from '../server/transport.mjs';
+import {hasHelius,hasPro,limits,liveData} from '../server/transport.mjs';
 import {verifyMint} from '../server/token-proof.mjs';
 import {Problem,publicError,setting} from '../server/common.mjs';
 import {StudioStore,retentionDays} from './storage.mjs';
@@ -149,7 +149,7 @@ async function route(req,env){
     if((origin&&origin!==u.origin)||['cross-site','same-site'].includes(req.headers.get('sec-fetch-site')))throw new Problem(403,'This action must start on Chainframe.');
     if(!/^\/api\/(?:preview|investigate|radar\/scan|frames\/[a-z0-9-]{2,128}\/(?:export|mint-proof))$/.test(p))throw new Problem(404,'Unknown action.');
   }else{
-    if(p==='/api/status')return json({hosted:true,retentionDays,liveData:liveData(),market:liveData()?'Public access configured':'Saved only',helius:hasHelius()?'Configured':'Saved only',allowances:limits(),analysis:'Deterministic',x:'Disabled',grok:'Disabled'});
+    if(p==='/api/status')return json({hosted:true,retentionDays,liveData:liveData(),market:hasPro()?'CoinGecko API configured':liveData()&&limits().public?'Public access configured':'Saved only',helius:hasHelius()?'Configured':'Saved only',allowances:limits(),analysis:'Deterministic',x:'Disabled',grok:'Disabled'});
     if(RAW.test(p))return bundled(env,p+'.json');
     if(ASSET.test(p))return env.ASSETS.fetch(req);
     if(p==='/'||allowedPath.test(p)){

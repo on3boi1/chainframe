@@ -4,9 +4,9 @@ export const retentionDays=7;
 const dayKey=()=>new Date().toISOString().slice(0,10);
 const budgets={
   helius:[1000,150],
-  public:[48,16],
+  public:[0,0],
   context:[12,4],
-  coingecko:[0,0],
+  coingecko:[48,16],
   radar:[3,1],
   reports:[600,40]
 };
