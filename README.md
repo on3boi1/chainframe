@@ -1,6 +1,6 @@
 # CHAINFRAME
 
-[Open CHAINFRAME](https://chainframe.orbitrals64.workers.dev/) · [Start an investigation](https://chainframe.orbitrals64.workers.dev/investigate) · [Nosana replay](https://chainframe.orbitrals64.workers.dev/frame/nosana-market) · [Inspect the evidence](https://chainframe.orbitrals64.workers.dev/frame/nosana-market#proof)
+[Open CHAINFRAME](https://chainframe.pages.dev/) · [Start an investigation](https://chainframe.pages.dev/investigate) · [Nosana replay](https://chainframe.pages.dev/frame/nosana-market) · [Inspect the evidence](https://chainframe.pages.dev/frame/nosana-market#proof)
 
 **Replay the move. Check the evidence.** CHAINFRAME turns a token, a public Solana address or a dated question into a shareable investigation for researchers and market storytellers.
 
@@ -46,6 +46,8 @@ node scripts/build-cloudflare.mjs
 The verifier checks saved payloads and hashes. To regenerate the optional local media editions use Python with [Pillow](media/requirements.txt), FFmpeg with libx264, and `node scripts/build-editions.mjs`. Browser QA uses Playwright and Chrome.
 
 ## Cloudflare
+
+The short public address is served by Cloudflare Pages. The [Pages entry point](cloudflare/pages/public/_worker.js) forwards requests to the same Worker through a private service binding, with one set of secrets and usage counters. After deploying the Worker, run `wrangler pages deploy public --project-name chainframe --branch main` from `cloudflare/pages` to update this entry point.
 
 Build with `node scripts/build-cloudflare.mjs` before running Wrangler 4. The build copies only the web assets, selected public examples and verified captures into `.runtime/public`. The Worker serves these assets and runs the same investigation engine as the local studio. A SQLite Durable Object coordinates global and per-visitor usage limits, caches and report expiry. Configure a dedicated CoinGecko key with `wrangler secret put COINGECKO_PRO_API_KEY` and a dedicated Helius key with `wrangler secret put HELIUS_API_KEY` on your own Worker. Review [the deployment settings](wrangler.jsonc) and [hard ceilings](cloudflare/storage.mjs) before using `wrangler deploy`.
 
