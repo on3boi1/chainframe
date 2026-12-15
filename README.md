@@ -53,7 +53,7 @@ Build with `node scripts/build-cloudflare.mjs` before running Wrangler 4. The bu
 
 ## Long Tail hackathon build
 
-The December build combines an interactive replay, comparisons, dated public wallet activity, contract corroboration, evidence inspection, Radar, media export and unlisted reports. The [captioned demo](output/submission/chainframe-demo.mp4) uses recorded examples in the working studio. Its final scene illustrates a proposed X mention and reply. Automated X replies and Grok are disabled. The local draft review queue has no publishing permissions.
+The December build combines an interactive replay, comparisons, dated public wallet activity, contract corroboration, evidence inspection, Radar, media export and unlisted reports. The [48-second narrated demo](output/submission/chainframe-x-first.mp4) opens with a proposed X mention and reply, then shows the public site and the recorded Nosana replay. [Subtitles](output/submission/chainframe-x-first.srt) and [a walkthrough](output/submission/X-first.md) are included. Automated X replies and Grok are disabled. The local draft review queue has no publishing permissions.
 
 ## Screenshots
 

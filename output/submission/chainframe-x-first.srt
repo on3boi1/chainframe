@@ -1,0 +1,56 @@
+1
+00:00:00,290 --> 00:00:02,635
+Imagine tagging @chainframe8 on X.
+
+2
+00:00:02,735 --> 00:00:05,370
+How far did Nosana fall that week?
+
+3
+00:00:06,760 --> 00:00:09,080
+In this preview, Chainframe would check
+
+4
+00:00:09,090 --> 00:00:11,685
+CoinGecko prices and Solana records.
+
+5
+00:00:12,380 --> 00:00:14,940
+After review, you would get this reply.
+
+6
+00:00:14,950 --> 00:00:18,940
+The weekly loss, the biggest drop,
+and a link to the replay.
+
+7
+00:00:20,220 --> 00:00:22,400
+On the website, click Investigate,
+
+8
+00:00:22,420 --> 00:00:25,200
+type Nosana and press Enter.
+
+9
+00:00:26,250 --> 00:00:29,550
+Press play to follow each hourly price
+from CoinGecko.
+
+10
+00:00:30,270 --> 00:00:33,700
+From the peak to the low,
+it fell 28.4%.
+
+11
+00:00:34,350 --> 00:00:38,400
+Then it recovered.
+It ended the week down 8.8%.
+
+12
+00:00:39,270 --> 00:00:43,260
+Open the evidence to check the prices
+and the transaction on Solana.
+
+13
+00:00:44,250 --> 00:00:47,540
+Try it today at chainframe.pages.dev.
