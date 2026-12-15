@@ -1,5 +1,7 @@
 # CHAINFRAME
 
+[Open CHAINFRAME](https://chainframe.orbitrals64.workers.dev/) · [Start an investigation](https://chainframe.orbitrals64.workers.dev/investigate) · [Nosana replay](https://chainframe.orbitrals64.workers.dev/frame/nosana-market) · [Inspect the evidence](https://chainframe.orbitrals64.workers.dev/frame/nosana-market#proof)
+
 **Replay the move. Check the evidence.** CHAINFRAME turns a token, a public Solana address or a dated question into a shareable investigation for researchers and market storytellers.
 
 Start with Nosana. Between 1 and 8 December 2026, NOS lost 8.80% from the first observation to the last. That number hides a 28.43% fall from an earlier peak. Compare the same period with SOL, which lost 18.37%, and inspect the hourly samples behind each calculation. An independent Solana receipt checks the mint. It does not establish why the price changed.

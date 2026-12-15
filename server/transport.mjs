@@ -1,3 +1,4 @@
+import {Buffer} from 'node:buffer';
 import {hash,Problem,setting} from './common.mjs';
 let readLocal=()=>({});
 export function setLocalConfigReader(reader){readLocal=reader;}
@@ -56,7 +57,8 @@ export function client(store){
         if(++jobRequests>12)throw new Problem(429,'The per-investigation request budget was reached.');
         store.spend(provider,cost,allowance(provider));
         try{
-          const res=await fetch(u,{method:body?'POST':'GET',redirect:'error',headers:{accept:'application/json',...(body?{'content-type':'application/json'}:{}),...headers},body:body?JSON.stringify(body):undefined,signal:AbortSignal.timeout(9500)});
+          // Reject redirects via the !res.ok path. Workerd supports manual redirects.
+          const res=await fetch(u,{method:body?'POST':'GET',redirect:store.edgeRuntime?'manual':'error',headers:{accept:'application/json',...(body?{'content-type':'application/json'}:{}),...headers},body:body?JSON.stringify(body):undefined,signal:AbortSignal.timeout(9500)});
           if(res.status>=500&&attempt===0){await res.body?.cancel();await new Promise(r=>setTimeout(r,300));continue;}
           if(!res.ok){await res.body?.cancel();throw new Problem([404,429].includes(res.status)?res.status:503,({401:'This source needs a different access plan or key.',403:'This data is unavailable with the current access.',404:'The provider could not find this record.',429:'The data source is busy. Try later or open a saved replay.'})[res.status]||'The data source is temporarily unavailable.');}
           let bytes=0;const pieces=[];
@@ -75,7 +77,10 @@ export function client(store){
             if(err.status===429)paused.set(provider,err);
             throw err;
           }
-          if(attempt===1)throw new Problem(503,'The data source did not respond in time. Saved replays are still available.');
+          if(attempt===1){
+            const timedOut=err?.name==='TimeoutError'||err?.name==='AbortError';
+            throw new Problem(503,timedOut?'The data source did not respond in time. Saved replays are still available.':'The provider connection failed. Try again or open a saved replay.');
+          }
         }
       }
     });

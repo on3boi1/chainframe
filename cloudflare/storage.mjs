@@ -73,6 +73,7 @@ export class StudioStore {
       this.reserve(dayKey(),type,who,cost,Math.min(globalMax,cap),userMax);
     };
     return {
+      edgeRuntime:true,
       spend,
       throttle:()=>this.reserve(new Date().toISOString().slice(0,16),'minute',who,1,600,30),
       seed(){},
