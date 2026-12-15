@@ -1,0 +1,19 @@
+{
+  "name": "chainframe-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Evidence-backed market replays and public Solana investigations",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "preview": "node scripts/preview.mjs",
+    "start": "node --env-file-if-exists=.env server/index.mjs",
+    "dev": "node --watch --env-file-if-exists=.env server/index.mjs",
+    "test": "node --test tests/*.test.mjs cloudflare/storage.test.mjs",
+    "review": "node --env-file-if-exists=.env scripts/review.mjs",
+    "radar": "node --env-file-if-exists=.env scripts/radar.mjs",
+    "build:cloudflare": "node scripts/build-cloudflare.mjs"
+  }
+}

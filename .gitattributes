@@ -1,0 +1,7 @@
+* text=auto
+data/**/*.json -text
+*.mp4 binary
+*.png binary
+*.woff2 binary
+*.webp binary
+*.ttf binary

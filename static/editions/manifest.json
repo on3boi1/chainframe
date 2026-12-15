@@ -1,0 +1,26 @@
+{
+  "nosana-market": {
+    "digest": "194bb1ab3f03d5601e62b4a2022e7dff0484a6f516e9820d5f0cd53763a64117",
+    "version": "frame-film-v5",
+    "file": "nosana-market.mp4",
+    "sha256": "b7d5362183589301a202395f71bb3fc1734d2d2d2a790eea6a79b5171649ccee"
+  },
+  "solana-ftx": {
+    "digest": "a2420acdd9436f8743060ebe6867c0b02bc90b9c48c4e5c6a1f6d215feba1d6c",
+    "version": "frame-film-v5",
+    "file": "solana-ftx.mp4",
+    "sha256": "5769913236ca46b11afb2750f31b3acdecd893965f04f447628024564745ea04"
+  },
+  "mad-lads-november-2026": {
+    "digest": "819e5f6da0139ce11c6b8ed564b9694f4a1706e74d1fb2909e28c500ca4b3033",
+    "version": "frame-film-v5",
+    "file": "mad-lads-november-2026.mp4",
+    "sha256": "efc79a71640b5acdda697d34912461ee3c99e169fca585fd5d725f480183df78"
+  },
+  "fox-7637-settlement": {
+    "digest": "11da9b9480814859602309fd1d5914d4f02cb1e166dfa6be011bb9e499e4e196",
+    "version": "frame-film-v5",
+    "file": "fox-7637-settlement.png",
+    "sha256": "e0e8556c833d63aa25fa48238c821627297786d7be0701deebbd20b1b08c1904"
+  }
+}

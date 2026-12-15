@@ -1,0 +1,157 @@
+{
+  "slug": "fox-7637-settlement",
+  "kind": "wallet",
+  "title": "Inside a 72 SOL settlement",
+  "subtitle": "Follow one wallet through the purchase of Fox #7637 on Magic Eden.",
+  "asset": {
+    "name": "Fox #7637 buyer",
+    "symbol": "SOL",
+    "network": "solana",
+    "address": "CKs1E69a2e9TmH4mKKLrXFF8kD3ZnwKjoEuXa6sz9WqX"
+  },
+  "unit": "SOL",
+  "metric": "wallet activity",
+  "scope": "single-receipt",
+  "window": {
+    "start": "2023-01-11T13:54:01Z",
+    "end": "2023-01-11T13:54:01Z"
+  },
+  "observedAt": "2023-01-11T13:54:01Z",
+  "retrievedAt": "2026-12-08T23:04:30Z",
+  "source": "Helius",
+  "sourceMode": "archived provider receipt",
+  "points": [],
+  "holdings": [],
+  "nativeBalance": null,
+  "transactions": [
+    {
+      "signature": "5nNtjezQMYBHvgSQmoRmJPiXGsPAWmJPoGSa64xanqrauogiVzFyGQhKeFataHGXq51jR2hjbzNTkPUpP787HAmL",
+      "time": "2023-01-11T13:54:01Z",
+      "kind": "NFT purchase",
+      "detail": "The buyer received one Fox #7637 NFT. Helius reports a gross sale price of 72 SOL on Magic Eden.",
+      "slot": 171942732,
+      "address": "CKs1E69a2e9TmH4mKKLrXFF8kD3ZnwKjoEuXa6sz9WqX",
+      "amount": 72.0,
+      "unit": "SOL",
+      "fee": 1e-05,
+      "netChange": -72.93804928,
+      "mint": "FdsNQE5EeCe57tbEYCRV1JwW5dzNCof7MUTaGWhmzYqu",
+      "url": "https://explorer.solana.com/tx/5nNtjezQMYBHvgSQmoRmJPiXGsPAWmJPoGSa64xanqrauogiVzFyGQhKeFataHGXq51jR2hjbzNTkPUpP787HAmL",
+      "direction": "purchase"
+    }
+  ],
+  "receipt": {
+    "signature": "5nNtjezQMYBHvgSQmoRmJPiXGsPAWmJPoGSa64xanqrauogiVzFyGQhKeFataHGXq51jR2hjbzNTkPUpP787HAmL",
+    "slot": 171942732,
+    "timestamp": 1673445241,
+    "type": "NFT_SALE",
+    "venue": "MAGIC_EDEN",
+    "buyer": "CKs1E69a2e9TmH4mKKLrXFF8kD3ZnwKjoEuXa6sz9WqX",
+    "seller": "5DxD5ViWjvRZEkxQEaJHZw2sBsso6xoXx3wGFNKgXUzE",
+    "assetMint": "FdsNQE5EeCe57tbEYCRV1JwW5dzNCof7MUTaGWhmzYqu",
+    "grossLamports": 72000000000,
+    "feePayer": "CKs1E69a2e9TmH4mKKLrXFF8kD3ZnwKjoEuXa6sz9WqX",
+    "feeLamports": 10000,
+    "buyerNativeChangeLamports": -72938049280,
+    "nativeChanges": [
+      {
+        "account": "CKs1E69a2e9TmH4mKKLrXFF8kD3ZnwKjoEuXa6sz9WqX",
+        "lamports": -72938049280
+      },
+      {
+        "account": "5DxD5ViWjvRZEkxQEaJHZw2sBsso6xoXx3wGFNKgXUzE",
+        "lamports": 71860273440
+      },
+      {
+        "account": "25DTUAd1roBFoUQaxJQByL6Qy2cKQCBp4bK9sgfy9UiM",
+        "lamports": -2039280
+      },
+      {
+        "account": "DTYuh7gAGGZg2okM7hdFfU1yMY9LUemCiPyD5Z5GCs6Z",
+        "lamports": 2039280
+      },
+      {
+        "account": "rFqFJ9g7TGBD8Ed7TPDnvGKZ5pWLPDyxLcvcH2eRCtt",
+        "lamports": 1080000000
+      },
+      {
+        "account": "CgXS5xC3qAGSg9txD9bS7BUgugZwshivGXpCJcGmdwrd",
+        "lamports": -2234160
+      }
+    ],
+    "nativeTransfers": [
+      {
+        "amount": 72936000000,
+        "fromUserAccount": "CKs1E69a2e9TmH4mKKLrXFF8kD3ZnwKjoEuXa6sz9WqX",
+        "toUserAccount": "AAaTGaA3uVqikfVEwoSG7EwkCb4bBDsMEyueiVUS5CaU"
+      },
+      {
+        "amount": 2011440,
+        "fromUserAccount": "CKs1E69a2e9TmH4mKKLrXFF8kD3ZnwKjoEuXa6sz9WqX",
+        "toUserAccount": "D8TxfGwdu9MiNMoJmUoC9wQfNfNT7Lnm6DzifQHRTy6B"
+      },
+      {
+        "amount": 71856000000,
+        "fromUserAccount": "AAaTGaA3uVqikfVEwoSG7EwkCb4bBDsMEyueiVUS5CaU",
+        "toUserAccount": "5DxD5ViWjvRZEkxQEaJHZw2sBsso6xoXx3wGFNKgXUzE"
+      },
+      {
+        "amount": 1080000000,
+        "fromUserAccount": "AAaTGaA3uVqikfVEwoSG7EwkCb4bBDsMEyueiVUS5CaU",
+        "toUserAccount": "rFqFJ9g7TGBD8Ed7TPDnvGKZ5pWLPDyxLcvcH2eRCtt"
+      },
+      {
+        "amount": 2039280,
+        "fromUserAccount": "CKs1E69a2e9TmH4mKKLrXFF8kD3ZnwKjoEuXa6sz9WqX",
+        "toUserAccount": "DTYuh7gAGGZg2okM7hdFfU1yMY9LUemCiPyD5Z5GCs6Z"
+      }
+    ],
+    "tokenTransfers": [
+      {
+        "fromTokenAccount": "25DTUAd1roBFoUQaxJQByL6Qy2cKQCBp4bK9sgfy9UiM",
+        "fromUserAccount": "1BWutmTvYPwDtmw9abTkS4Ssr8no61spGAvW1X6NDix",
+        "mint": "FdsNQE5EeCe57tbEYCRV1JwW5dzNCof7MUTaGWhmzYqu",
+        "toTokenAccount": "DTYuh7gAGGZg2okM7hdFfU1yMY9LUemCiPyD5Z5GCs6Z",
+        "toUserAccount": "CKs1E69a2e9TmH4mKKLrXFF8kD3ZnwKjoEuXa6sz9WqX",
+        "tokenAmount": 1,
+        "tokenStandard": "NonFungible"
+      }
+    ]
+  },
+  "receiptSha256": "801e57d5c9bcf06819513e38aea3b397203eebaaa5568aad415ba9b514414bd3",
+  "evidence": [
+    {
+      "kind": "reported",
+      "label": "Helius mainnet webhook receipt",
+      "url": "https://www.helius.dev/blog/webhook-to-email",
+      "observedAt": "2023-01-11T13:54:01Z",
+      "detail": "The published receipt identifies the buyer, seller, gross price, transaction fee, slot, and signature. The article uses this historical mainnet payload to demonstrate webhook delivery."
+    },
+    {
+      "kind": "reported",
+      "label": "Published transfer legs",
+      "url": "https://github.com/wkennedy/helius-webhooks-tutorial",
+      "observedAt": "2023-01-11T13:54:01Z",
+      "detail": "A second publication reproduces the same Helius payload with five native transfer legs and one NFT transfer. These publications share one underlying source."
+    },
+    {
+      "kind": "analysis",
+      "label": "Settlement reconciliation",
+      "url": "https://github.com/wkennedy/helius-webhooks-tutorial",
+      "observedAt": "2023-01-11T13:54:01Z",
+      "detail": "The buyer account changed by -72.93804928 SOL. Across all listed accounts, native changes sum to −0.00001 SOL, matching the network fee. The gross sale price and the buyer’s full native balance change describe different quantities."
+    },
+    {
+      "kind": "unknown",
+      "label": "Inspect the transaction on Solana Explorer",
+      "url": "https://explorer.solana.com/tx/5nNtjezQMYBHvgSQmoRmJPiXGsPAWmJPoGSa64xanqrauogiVzFyGQhKeFataHGXq51jR2hjbzNTkPUpP787HAmL",
+      "observedAt": "2023-01-11T13:54:01Z",
+      "detail": "Use the archived signature to inspect finality in the explorer. This capture did not issue an authenticated finality query."
+    }
+  ],
+  "coverage": [
+    "One published mainnet transaction at slot 171,942,732. The address denotes the buyer account in the recorded sale.",
+    "Current SOL balance, wallet holdings, DeFi positions, and later ownership were outside the receipt.",
+    "The source is a Helius webhook payload reproduced in documentation. Fresh RPC finality requires an authenticated Helius lookup."
+  ]
+}

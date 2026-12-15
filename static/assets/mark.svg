@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="400" viewBox="0 0 400 400">
+<title>Chainframe profile mark</title>
+<desc>An ivory open frame with opposing clipped corners. A detached citron signal crosses the open right side on a deep pine field.</desc>
+<rect x="0" y="0" width="400" height="400" rx="0" fill="#102019"/>
+<path id="open-frame" fill="#F0F1E7" d="M132 84H294V160H252V126H150L112 164V274H232L252 254V240H294V272L250 316H70V146Z"/><path id="signal" fill="#C8F878" d="M191 184H330V216H159Z"/>
+</svg>

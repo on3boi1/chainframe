@@ -1,0 +1,3 @@
+Pillow>=10,<13
+# Optional alternative to supplying an existing FFmpeg executable on PATH
+imageio-ffmpeg==0.6.0
